@@ -1,4 +1,4 @@
-base_url = "https://api.apj.security.cisco.com/firewall"
+base_url = "https://apj.manage.security.cisco.com"
 
 managed_tenants = [
   {

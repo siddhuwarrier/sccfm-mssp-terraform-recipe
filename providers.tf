@@ -2,7 +2,7 @@ terraform {
   required_providers {
     sccfm = {
       source  = "CiscoDevNet/sccfm"
-      version = "0.3.2"
+      version = "0.3.4"
     }
   }
 }
