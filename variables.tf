@@ -17,3 +17,14 @@ variable "managed_tenants" {
   description = "List of tenants to provision in the MSP portal"
   default     = []
 }
+
+variable "msp_portal_users" {
+  type = list(object({
+    name         = string
+    first_name = string
+    last_name = string
+    role = string
+  }))
+  description = "List of MSP portal users"
+  default     = []
+}
