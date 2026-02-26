@@ -1,0 +1,25 @@
+# This file is maintained automatically by "terraform init".
+# Manual edits may be lost in future updates.
+
+provider "registry.terraform.io/ciscodevnet/sccfm" {
+  version     = "0.3.2"
+  constraints = "0.3.2"
+  hashes = [
+    "h1:0Knx5zY1BCTpjEAmTmCQDp7kqwxk8nDyCJlGEGAqkt4=",
+    "zh:3d9d0f9f5781230a8851b1c063b1076c6c88e7536a679c71732d9c82dfa2aae3",
+    "zh:46ee722973b0ce97cac3b4c5d7b1d8c9461845a30406940980048470eea6ca91",
+    "zh:482f6e1f9007513b2b541b31a68cf6d0cb0d0a1ed4da0afae7469d63a7010ad9",
+    "zh:4fe00b07c282ef1f2e84e7b9995b0cb4a1fb0106fde91d98bc2eb1f52852f435",
+    "zh:6792ba198ed2f00ea75a03888f0529308c0f1c08b4f7890e8bea977cecff5e27",
+    "zh:780e4e0ef86107c94b631ce5e76b50be44a7895a076e19ac31d6ed1a555e9cbb",
+    "zh:79f66d06316cda4febdc0b271c718c045975c3d59bc33021bd6152e3d4340b94",
+    "zh:890df766e9b839623b1f0437355032a3c006226a6c200cd911e15ee1a9014e9f",
+    "zh:a44107c70a3e243512fa9ee98a44a941fc13f3f2835ac60c7ca65fefb6e32e00",
+    "zh:b6813bd772e644dcb6fa776617981b20a5e02073a53fcc947c404b20d8122253",
+    "zh:b7e95b52ff976f25ae227292347b2483a389856c64a7856b3b69dcfc05ecb026",
+    "zh:d2405cb88fda5bd52a4e59fb2a74761b660890ada3cb1b60086dfb64bc30b587",
+    "zh:d5f8ed385f64061ed2d39f17ca585a4f91b708c1d8d8ba208e25441cd746558e",
+    "zh:e1e3173f6fb91214236880f445f5e4707e5e42c31bc82a7865a3663086c7aa03",
+    "zh:f76c73dc787387d9e5c7f04089152724405895ab66e98db56d510858c694312c",
+  ]
+}

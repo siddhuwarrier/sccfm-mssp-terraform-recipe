@@ -1,0 +1,6 @@
+# Terragrunt/Terraform
+.terragrunt-cache/
+.terraform/
+*.tfstate
+*.tfstate.backup
+.idea

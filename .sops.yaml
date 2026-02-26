@@ -1,0 +1,3 @@
+creation_rules:
+  - path_regex: \.sops\.json$
+    age: "age1k2x0mc64whulalxa8h2t53gyaztnsd7u9vzn2gazz0wf0hxtevkscy8wwt"
