@@ -1,4 +1,4 @@
-# MSSP Setup
+# Recipe for automating your MSSP lifecycle using SCC Firewall Manager
 
 Automated provisioning and management of tenants across multiple SCC Firewall Manager MSP portals using [Terragrunt](https://terragrunt.gruntwork.io/) and the [CiscoDevNet/sccfm](https://registry.terraform.io/providers/CiscoDevNet/sccfm/latest) Terraform provider.
 
